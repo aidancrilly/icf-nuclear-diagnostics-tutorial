@@ -2,7 +2,7 @@
 
 The hands-on notebook from the York CDT short course *Nuclear diagnostics of burning ICF plasmas*
 (December 2026). You measure an ion temperature, a hot-spot velocity and an areal density from neutron
-spectra, the way it is done at NIF, using [NeSST](https://github.com/aidancrilly/NeSST) (the Neutron
+spectra, using [NeSST](https://github.com/aidancrilly/NeSST) (the Neutron
 Scattered Spectra Tool).
 
 - **Part A:** fit a DT peak in energy space.
