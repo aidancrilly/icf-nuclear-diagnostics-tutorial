@@ -10,6 +10,14 @@ Scattered Spectra Tool).
 - **Part C:** fit four synthetic "shots" made by a neutron-transport code, then get the areal density
   from the downscattered neutrons.
 
+## The lectures
+
+The two lectures that come before the hands-on session, as PDFs (one page per slide; animations shown
+as a single frame):
+
+- [Lecture 1: nuclear diagnostics of burning ICF plasmas](slides/burn-diagnostics-intro.pdf)
+- [Lecture 2: research highlights](slides/burn-diagnostics-research.pdf)
+
 ## Run it in Colab
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/aidancrilly/icf-nuclear-diagnostics-tutorial/blob/main/tutorial.ipynb)
